@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Tic Tac Toe Board</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        h1 {
+            color: white;
+            margin-bottom: 25px;
+            letter-spacing: 3px;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+        }
+
+        .board {
+            display: grid;
+            grid-template-columns: repeat(3, 120px);
+            grid-template-rows: repeat(3, 120px);
+            gap: 12px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 25px;
+            backdrop-filter: blur(10px);
+            box-shadow:
+                0 8px 32px rgba(0, 0, 0, 0.35),
+                inset 0 0 15px rgba(255, 255, 255, 0.05);
+        }
+
+        .cell {
+            background: rgba(255, 255, 255, 0.12);
+            border: 2px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 3rem;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .cell:hover {
+            transform: translateY(-5px) scale(1.05);
+            background: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 0 20px rgba(96, 165, 250, 0.5);
+        }
+
+        .X {
+            color: #60a5fa;
+            text-shadow: 0 0 15px #60a5fa;
+        }
+
+        .O {
+            color: #f472b6;
+            text-shadow: 0 0 15px #f472b6;
+        }
+
+        .status {
+            margin-top: 20px;
+            color: white;
+            font-size: 1.3rem;
+            font-weight: bold;
+            min-height: 30px;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+        }
+
+        #resetBtn {
+            margin-top: 15px;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+            color: white;
+            background: linear-gradient(135deg, #3b82f6, #2563eb);
+            transition: .3s;
+        }
+
+        #resetBtn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(59, 130, 246, .6);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>TIC TAC TOE</h1>
+
+        <div class="board">
+            <div id="0" class="cell"></div>
+            <div id="1" class="cell"></div>
+            <div id="2" class="cell"></div>
+            <div id="3" class="cell"></div>
+            <div id="4" class="cell"></div>
+            <div id="5" class="cell"></div>
+            <div id="6" class="cell"></div>
+            <div id="7" class="cell"></div>
+            <div id="8" class="cell"></div>
+        </div>
+
+        <div class="status" id="status">
+            Your Turn (O)
+        </div>
+
+        <button id="resetBtn">New Game</button>
+    </div>
+    <script src="./main.js"></script>
+</body>
+
+</html>
